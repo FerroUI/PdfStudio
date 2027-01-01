@@ -11,6 +11,7 @@ import { pipelinePlan, validateDocument, isEdited } from './model.js';
 import { pageGeometry } from './pdf-layout.js';
 
 const NS = 'http://ns.adobe.com/xfdf/';
+// A namespace identifier, not an address: exported XFDF files carry it, so it never changes.
 const PS = 'https://wieslawsoltes.github.io/PdfStudio/xfdf/1';
 const MAX_BYTES = 16 * 1024 * 1024,
   MAX_RECORDS = 20000;

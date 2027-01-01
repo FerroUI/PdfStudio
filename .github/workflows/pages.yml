@@ -84,7 +84,9 @@ jobs:
   browser:
     name: FerroUI browser build
     runs-on: ubuntu-latest
-    timeout-minutes: 210
+    # The rendered suites draw with software WebGPU and take two to more than four hours,
+    # depending on the runner. GitHub stops a job at six hours.
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:

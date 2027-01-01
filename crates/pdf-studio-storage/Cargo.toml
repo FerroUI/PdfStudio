@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 license = "MIT"
 description = "Provider-neutral file storage contracts, cloud request planning and portable asynchronous clients"
-repository = "https://github.com/wieslawsoltes/PdfStudio"
+repository = "https://github.com/FerroUI/PdfStudio"
 
 [features]
 default = []

@@ -284,9 +284,9 @@ and modal isolation, resize anchoring, and correct batch/page actions after recy
 thumbnail updates must preserve source/reveal counters and current scroll position. These are
 acceptance requirements, not claims that the new build has already passed them.
 
-[GitHub Actions](https://github.com/wieslawsoltes/PdfStudio/actions) records the exact verified
+[GitHub Actions](https://github.com/FerroUI/PdfStudio/actions) records the exact verified
 revision and publishes the screenshots. The deployed
-[build-info.json](https://wieslawsoltes.github.io/PdfStudio/build-info.json) identifies the live
+[build-info.json](https://ferroui.com/PdfStudio/build-info.json) identifies the live
 application and pinned FerroUI revisions. Refer to [validation.md](validation.md) for release
 evidence and remaining real-device/format coverage.
 
