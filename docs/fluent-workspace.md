@@ -201,7 +201,7 @@ are at least 44 pixels, and related commands share row height, width and eight-p
 spacing. Empty Home is captured at 320 × 568, 390 × 844 and 1280 × 900 before scrolling.
 
 CI requires the core and compiled-browser jobs before deployment. The live
-[build metadata](https://wieslawsoltes.github.io/PdfStudio/build-info.json) identifies the
+[build metadata](https://ferroui.com/PdfStudio/build-info.json) identifies the
 published source revision. Physical mobile camera, keyboard and file-provider integration
 remain separate from browser viewport emulation.
 

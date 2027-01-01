@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 license = "MIT"
 description = "Portable signing workflows and incremental PDF detached CMS signature preparation"
-repository = "https://github.com/wieslawsoltes/PdfStudio"
+repository = "https://github.com/FerroUI/PdfStudio"
 
 [dependencies]
 serde = { version = "1.0.229", features = ["derive"] }

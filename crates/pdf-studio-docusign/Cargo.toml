@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 license = "MIT"
 description = "Reusable DocuSign eSignature v2.1 client, complete OpenAPI catalog and public PKCE OAuth"
-repository = "https://github.com/wieslawsoltes/PdfStudio"
+repository = "https://github.com/FerroUI/PdfStudio"
 
 [features]
 default = []

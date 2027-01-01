@@ -172,7 +172,7 @@ malformed/entity/thread-cycle rejection, global identity migration, locked-recor
 guards, OAuth origin/state/source/replay checks, stream cancellation, actual provider
 HTTP contracts, storage revisions/parent identities, and complete browser workspace
 save/open semantics. Its exact current count and rendered acceptance outcome are
-reported by the [GitHub Actions run](https://github.com/wieslawsoltes/PdfStudio/actions).
+reported by the [GitHub Actions run](https://github.com/FerroUI/PdfStudio/actions).
 The three native core suites passed **55 tests**, and the interaction helper passed
 **7 tests**. `npm audit` reported **zero known vulnerabilities** with the pinned XML
 parser and archive dependency installed.
@@ -236,10 +236,10 @@ The initial validation found and fixed an explicit browser `skia` feature requir
 and a changed `TextBox` placeholder API. The complete UI crate and the complete
 Emscripten application then passed compilation checks with the Skia renderer enabled.
 Full browser build and deployed interactive checks are recorded by the linked
-[GitHub Actions runs](https://github.com/wieslawsoltes/PdfStudio/actions).
+[GitHub Actions runs](https://github.com/FerroUI/PdfStudio/actions).
 
 The first public release was deployed successfully by
-[run 46155089487](https://github.com/wieslawsoltes/PdfStudio/actions/runs/46155089487).
+[run 46155089487](https://github.com/FerroUI/PdfStudio/actions/runs/46155089487).
 Its clean optimized browser build completed in 13 minutes 26 seconds. All three
 jobs passed, including the actual scan/edit/download/mobile workflow. The browser
 test made 15 requests without a reported load failure or browser error.
@@ -263,7 +263,7 @@ without rebuilding the accessibility tree. CI now checks disabled/enabled
 transitions and stable node identities, and page thumbnails have explicit names.
 
 The full accessibility and project-restoration release passed
-[run 46164092268](https://github.com/wieslawsoltes/PdfStudio/actions/runs/46164092268)
+[run 46164092268](https://github.com/FerroUI/PdfStudio/actions/runs/46164092268)
 and deployed successfully. Its rendered browser workflow made 16 requests and
 verified both enabled-state transitions, stable semantic nodes, actual PDF
 download, project-file save/reopen with restored crop and preset, and mobile
@@ -282,7 +282,7 @@ actions, with no Chrome errors. The subsequent ZIP64 patch is covered by the
 ## Adaptive workspace validation — 2026-11-29
 
 The responsive workspace revision `b97f53e2909de08e1ccc24ae992ebf1d9229456e`
-passed [run 46224666077](https://github.com/wieslawsoltes/PdfStudio/actions/runs/46224666077)
+passed [run 46224666077](https://github.com/FerroUI/PdfStudio/actions/runs/46224666077)
 and was published to GitHub Pages. Core verification, the optimized Emscripten build,
 all 121 compiled-engine/JavaScript tests (zero skips), rendered acceptance, and deployment
 passed. The browser workflow completed 17 requests without a reported load failure or
@@ -316,10 +316,10 @@ pane-open events to repair the state.
 
 Desktop, tablet, compact desktop, phone, landscape, short-height, Home, Files, and tool
 captures were visually reviewed. Current release artifacts are available under
-[screenshots/desktop-editor.png](https://wieslawsoltes.github.io/PdfStudio/screenshots/desktop-editor.png),
-[screenshots/mobile-tools-editor.png](https://wieslawsoltes.github.io/PdfStudio/screenshots/mobile-tools-editor.png),
-and [screenshots/responsive-layout.json](https://wieslawsoltes.github.io/PdfStudio/screenshots/responsive-layout.json).
-The deployed [build-info.json](https://wieslawsoltes.github.io/PdfStudio/build-info.json)
+[screenshots/desktop-editor.png](https://ferroui.com/PdfStudio/screenshots/desktop-editor.png),
+[screenshots/mobile-tools-editor.png](https://ferroui.com/PdfStudio/screenshots/mobile-tools-editor.png),
+and [screenshots/responsive-layout.json](https://ferroui.com/PdfStudio/screenshots/responsive-layout.json).
+The deployed [build-info.json](https://ferroui.com/PdfStudio/build-info.json)
 identifies its exact application and FerroUI revisions. See
 [adaptive-workspace.md](adaptive-workspace.md) for the implementation policy and API contract.
 
@@ -365,17 +365,17 @@ input; properties are reached through the native inspector ScrollViewer.
 
 CI publishes these authored-fixture artifacts:
 
-- [Object workflow report](https://wieslawsoltes.github.io/PdfStudio/screenshots/object-editing.json)
-- [Desktop object selection](https://wieslawsoltes.github.io/PdfStudio/screenshots/desktop-pdf-objects-editor.png)
-- [Desktop text properties](https://wieslawsoltes.github.io/PdfStudio/screenshots/desktop-pdf-text-editor.png)
-- [Phone object properties](https://wieslawsoltes.github.io/PdfStudio/screenshots/mobile-pdf-objects-editor.png)
-- [Phone cross-page paste](https://wieslawsoltes.github.io/PdfStudio/screenshots/mobile-pdf-object-paste-editor.png)
-- [Saved edited PDF](https://wieslawsoltes.github.io/PdfStudio/screenshots/object-edited.pdf)
-- [Desktop text frame](https://wieslawsoltes.github.io/PdfStudio/screenshots/desktop-pdf-text-frame-editor.png)
-- [Desktop Bézier nodes](https://wieslawsoltes.github.io/PdfStudio/screenshots/desktop-pdf-path-nodes-editor.png)
-- [Phone Bézier nodes](https://wieslawsoltes.github.io/PdfStudio/screenshots/mobile-pdf-path-nodes-editor.png)
-- [Reflow after cross-document paste](https://wieslawsoltes.github.io/PdfStudio/screenshots/desktop-pdf-imported-text-reflow-editor.png)
-- [Cross-document edited PDF](https://wieslawsoltes.github.io/PdfStudio/screenshots/object-cross-document.pdf)
+- [Object workflow report](https://ferroui.com/PdfStudio/screenshots/object-editing.json)
+- [Desktop object selection](https://ferroui.com/PdfStudio/screenshots/desktop-pdf-objects-editor.png)
+- [Desktop text properties](https://ferroui.com/PdfStudio/screenshots/desktop-pdf-text-editor.png)
+- [Phone object properties](https://ferroui.com/PdfStudio/screenshots/mobile-pdf-objects-editor.png)
+- [Phone cross-page paste](https://ferroui.com/PdfStudio/screenshots/mobile-pdf-object-paste-editor.png)
+- [Saved edited PDF](https://ferroui.com/PdfStudio/screenshots/object-edited.pdf)
+- [Desktop text frame](https://ferroui.com/PdfStudio/screenshots/desktop-pdf-text-frame-editor.png)
+- [Desktop Bézier nodes](https://ferroui.com/PdfStudio/screenshots/desktop-pdf-path-nodes-editor.png)
+- [Phone Bézier nodes](https://ferroui.com/PdfStudio/screenshots/mobile-pdf-path-nodes-editor.png)
+- [Reflow after cross-document paste](https://ferroui.com/PdfStudio/screenshots/desktop-pdf-imported-text-reflow-editor.png)
+- [Cross-document edited PDF](https://ferroui.com/PdfStudio/screenshots/object-cross-document.pdf)
 
 These checks establish the listed behavior on the authored fixtures, not
 exhaustive Acrobat compatibility or physical-device coverage. See the
@@ -437,8 +437,8 @@ Visible preview work is bounded and tested against superseded document revisions
 The release gates require both the native/core job and the compiled browser job before
 GitHub Pages deploys. The latter rebuilds the processing Wasm, requires its integration
 tests, runs the retained-control interactions, and publishes screenshots. Consult the
-[workflow results](https://github.com/wieslawsoltes/PdfStudio/actions) and deployed
-[build metadata](https://wieslawsoltes.github.io/PdfStudio/build-info.json) for the exact
+[workflow results](https://github.com/FerroUI/PdfStudio/actions) and deployed
+[build metadata](https://ferroui.com/PdfStudio/build-info.json) for the exact
 revision verified and published.
 
 ## Coherent Fluent workspace verification — 2026-11-29
@@ -475,7 +475,7 @@ signing-composer checks remain part of the same browser workflow.
 
 See [fluent-workspace.md](fluent-workspace.md) for the destination and workflow design,
 [adaptive-workspace.md](adaptive-workspace.md) for exact presentation contracts, and
-the [workflow results](https://github.com/wieslawsoltes/PdfStudio/actions) for the
+the [workflow results](https://github.com/FerroUI/PdfStudio/actions) for the
 production build and rendered acceptance outcome of each published revision.
 
 ## Native scrolling acceptance — 2026-11-29

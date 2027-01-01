@@ -95,14 +95,19 @@ References: [Apple's iCloud service configuration](https://developer.apple.com/d
 For the standard GitHub Pages deployment, the application is at:
 
 ```text
-https://wieslawsoltes.github.io/PdfStudio/
+https://ferroui.com/PdfStudio/
 ```
 
 The Dropbox/Microsoft callback is:
 
 ```text
-https://wieslawsoltes.github.io/PdfStudio/oauth-callback.html
+https://ferroui.com/PdfStudio/oauth-callback.html
 ```
+
+The site moved to this address from `https://wieslawsoltes.github.io/PdfStudio/`. The move changes the origin, with two consequences:
+
+- Registrations made for the old address need the new JavaScript origin (Google) and the new callback URL (Dropbox, Microsoft).
+- Browser projects, browser workspace files, remembered device folders and settings belong to an origin, so those saved at the old address do not appear at the new one. A `.pdfstudio` file exported from one opens in the other.
 
 Use the actual deployment URL for a fork or custom domain. Redirect paths and trailing slashes must match the provider registration exactly. The build copies `web/lib/storage-providers/oauth-callback.html` to the distribution root. The callback has no dependency on the application bundle; it removes the authorization code from browser history, returns the result to the originating request through an origin-validated window message or state-specific same-origin BroadcastChannel, and closes after acknowledgment. This handoff supports browsers that sever the popup opener; the application document stays open.
 
@@ -110,7 +115,7 @@ Use the actual deployment URL for a fork or custom domain. Redirect paths and tr
 
 1. Create or select a Google Cloud project and enable the Google Drive API.
 2. Configure the OAuth consent screen and the full Drive scope. Add your test users while the application is in testing. For a public release, follow Google's restricted-scope verification requirements for the actual application and data handling.
-3. Create an OAuth client of type **Web application**. Add `https://wieslawsoltes.github.io` as an authorized JavaScript origin, or your own deployment origin. Origins contain no `/PdfStudio/` path.
+3. Create an OAuth client of type **Web application**. Add `https://ferroui.com` as an authorized JavaScript origin, or your own deployment origin. Origins contain no `/PdfStudio/` path.
 4. Configure the deployment's public client ID as described below, or use the advanced Application settings override. Do not enter or distribute a client secret.
 5. Choose **Sign in with Google** and grant Drive access in Google's account/consent window.
 

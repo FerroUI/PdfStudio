@@ -2,7 +2,7 @@
 
 **Scan, edit, annotate, prepare forms, and sign PDFs in a native FerroUI workspace.**
 
-[Open Pdf Studio](https://wieslawsoltes.github.io/PdfStudio/) · [Build status](https://github.com/wieslawsoltes/PdfStudio/actions) · [User guide](docs/user-guide.md) · [Fluent workspace](docs/fluent-workspace.md) · [Architecture](docs/architecture.md)
+[Open Pdf Studio](https://ferroui.com/PdfStudio/) · [Build status](https://github.com/FerroUI/PdfStudio/actions) · [User guide](docs/user-guide.md) · [Fluent workspace](docs/fluent-workspace.md) · [Architecture](docs/architecture.md)
 
 Pdf Studio is a document creation and review workspace built with **FerroUI**, its **WinUI theme**, and reusable **Rust imaging, document, review, and storage APIs**. The actual editor is rendered by FerroUI; browser adapters provide files, camera capture, persistence, cloud connections, PDF import, and OCR. Image processing and PDF assembly run on the device. Files transfer to cloud storage when you choose a connected provider.
 
@@ -141,7 +141,7 @@ See [scanning algorithms and research](docs/scanning.md), [PDF engine design](do
 Install Git, Rust, Node.js, Python 3, and the C/C++ build tools appropriate to your platform. The framework's setup script installs the pinned Emscripten toolchain and matching `wasm-bindgen` CLI.
 
 ```sh
-git clone https://github.com/wieslawsoltes/PdfStudio.git
+git clone https://github.com/FerroUI/PdfStudio.git
 cd PdfStudio
 git submodule update --init
 bash FerroUI/scripts/browser/setup.sh .tools
@@ -164,7 +164,7 @@ npm test
 
 Actual WebAssembly boundary tests run when the generated engine is available; the browser CI job requires them after building. Tests cover homography and corner accuracy, threshold border cases, alpha handling, deskew, illumination, invalid input, history, Unicode extraction, image deduplication, PDF geometry, project persistence, and browser PDF assembly. See [validation](docs/validation.md) for tested configurations and remaining device checks.
 
-GitHub Actions builds the real browser application, tests the engines and adapters, verifies that the editor renders, and deploys `dist` to GitHub Pages.
+GitHub Actions builds the real browser application, tests the engines and adapters, verifies that the editor renders, and deploys `dist` from `main` to GitHub Pages at <https://ferroui.com/PdfStudio/>.
 
 ## Scope and data handling
 

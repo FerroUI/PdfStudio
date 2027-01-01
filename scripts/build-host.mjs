@@ -153,7 +153,7 @@ await writeFile(
     {
       application: 'Pdf Studio',
       version: packageInfo.version,
-      source: 'https://github.com/wieslawsoltes/PdfStudio',
+      source: 'https://github.com/FerroUI/PdfStudio',
       commit: process.env.GITHUB_SHA || revision(root),
       ferroUI: revision(join(root, 'FerroUI')),
       builtAt: new Date().toISOString(),
